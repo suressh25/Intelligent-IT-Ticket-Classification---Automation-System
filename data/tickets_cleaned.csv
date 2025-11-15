@@ -1,0 +1,125 @@
+description,category,clean_text
+Power supply failure,hardware,power supply failure
+Network printer not responding,network,network printer not responding
+VPN connection not working,network,vpn connection not working
+Account locked out,access,account locked out
+Application needs update,software,application needs update
+Zoom meeting connection problems,software,zoom meeting connection problems
+Screen showing black lines,hardware,screen showing black lines
+Need access to shared folder,access,need access to shared folder
+Security clearance needed,access,security clearance needed
+Network switch down,network,network switch down
+Laptop not turning on,hardware,laptop not turning on
+Monitor display flickering,hardware,monitor display flickering
+Keyboard keys not working,hardware,keyboard keys not working
+Mouse not responding,hardware,mouse not responding
+Printer paper jam,hardware,printer paper jam
+Hard drive making noise,hardware,hard drive making noise
+Computer overheating,hardware,computer overheating
+USB ports not working,hardware,usb ports not working
+Battery not charging,hardware,battery not charging
+Speakers not working,hardware,speakers not working
+Webcam not detected,hardware,webcam not detected
+Power supply failure,hardware,power supply failure
+Cooling fan not working,hardware,cooling fan not working
+Cannot access network drive,network,cannot access network drive
+Internet connection is slow,network,internet connection is slow
+WiFi keeps disconnecting,network,wifi keeps disconnecting
+LAN cable not working,network,lan cable not working
+Router configuration issue,network,router configuration issue
+Firewall blocking website access,network,firewall blocking website access
+Cannot connect to company VPN,network,cannot connect to company vpn
+Network timeout errors,network,network timeout errors
+Unable to ping server,network,unable to ping server
+DNS resolution failing,network,dns resolution failing
+Port forwarding not working,network,port forwarding not working
+IP conflict detected,network,ip conflict detected
+Outlook not opening after update,software,outlook not opening after update
+Excel crashing when opening files,software,excel crashing when opening files
+Adobe not installing properly,software,adobe not installing properly
+Antivirus software error,software,antivirus software error
+MS Teams audio not working,software,ms teams audio not working
+Chrome browser freezing,software,chrome browser freezing
+Software license expired,software,software license expired
+Application throwing error code,software,application throwing error code
+Cannot install new software,software,cannot install new software
+Database connection failed,software,database connection failed
+PDF files not opening,software,pdf files not opening
+Email sync issues,software,email sync issues
+Zoom meeting connection problems,software,zoom meeting connection problems
+File permissions error,software,file permissions error
+Application needs update,software,application needs update
+Password reset required,access,password reset required
+Password reset required,access,password reset required
+Need access to shared folder,access,need access to shared folder
+Cannot login to system,access,cannot login to system
+Access denied error message,access,access denied error message
+New employee onboarding access,access,new employee onboarding access
+Permission denied for database,access,permission denied for database
+Need admin rights,access,need admin rights
+Two factor authentication not working,access,two factor authentication not working
+User account expired,access,user account expired
+Access card not working,access,access card not working
+Need VPN credentials,access,need vpn credentials
+Portal login failed,access,portal login failed
+Request access to application,access,request access to application
+Security clearance needed,access,security clearance needed
+VPN connection not working,network,vpn connection not working
+Cannot access network drive,network,cannot access network drive
+Internet connection is slow,network,internet connection is slow
+WiFi keeps disconnecting,network,wifi keeps disconnecting
+Network printer not responding,network,network printer not responding
+Cannot connect to company VPN,network,cannot connect to company vpn
+LAN cable not working,network,lan cable not working
+Router configuration issue,network,router configuration issue
+Firewall blocking website access,network,firewall blocking website access
+Cannot connect to company VPN,network,cannot connect to company vpn
+Network timeout errors,network,network timeout errors
+Unable to ping server,network,unable to ping server
+DNS resolution failing,network,dns resolution failing
+Port forwarding not working,network,port forwarding not working
+Network switch down,network,network switch down
+IP conflict detected,network,ip conflict detected
+Laptop not turning on,hardware,laptop not turning on
+Monitor display flickering,hardware,monitor display flickering
+Keyboard keys not working,hardware,keyboard keys not working
+Mouse not responding,hardware,mouse not responding
+Printer paper jam,hardware,printer paper jam
+Hard drive making noise,hardware,hard drive making noise
+Computer overheating,hardware,computer overheating
+USB ports not working,hardware,usb ports not working
+Battery not charging,hardware,battery not charging
+Screen showing black lines,hardware,screen showing black lines
+Speakers not working,hardware,speakers not working
+Webcam not detected,hardware,webcam not detected
+Power supply failure,hardware,power supply failure
+Cooling fan not working,hardware,cooling fan not working
+Laptop not turning on,hardware,laptop not turning on
+Outlook not opening after update,software,outlook not opening after update
+Excel crashing when opening files,software,excel crashing when opening files
+Adobe not installing properly,software,adobe not installing properly
+Antivirus software error,software,antivirus software error
+MS Teams audio not working,software,ms teams audio not working
+Chrome browser freezing,software,chrome browser freezing
+Software license expired,software,software license expired
+Application throwing error code,software,application throwing error code
+Cannot install new software,software,cannot install new software
+Database connection failed,software,database connection failed
+PDF files not opening,software,pdf files not opening
+Email sync issues,software,email sync issues
+Zoom meeting connection problems,software,zoom meeting connection problems
+File permissions error,software,file permissions error
+Password reset required,access,password reset required
+Account locked out,access,account locked out
+Need access to shared folder,access,need access to shared folder
+Cannot login to system,access,cannot login to system
+Access denied error message,access,access denied error message
+New employee onboarding access,access,new employee onboarding access
+Permission denied for database,access,permission denied for database
+Need admin rights,access,need admin rights
+Two factor authentication not working,access,two factor authentication not working
+User account expired,access,user account expired
+Access card not working,access,access card not working
+Need VPN credentials,access,need vpn credentials
+Portal login failed,access,portal login failed
+Request access to application,access,request access to application

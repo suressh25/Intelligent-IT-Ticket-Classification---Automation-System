@@ -1,0 +1,125 @@
+description,category
+Power supply failure,hardware
+Network printer not responding,network
+VPN connection not working,network
+Account locked out,access
+Application needs update,software
+Zoom meeting connection problems,software
+Screen showing black lines,hardware
+Need access to shared folder,access
+Security clearance needed,access
+Network switch down,network
+Laptop not turning on,hardware
+Monitor display flickering,hardware
+Keyboard keys not working,hardware
+Mouse not responding,hardware
+Printer paper jam,hardware
+Hard drive making noise,hardware
+Computer overheating,hardware
+USB ports not working,hardware
+Battery not charging,hardware
+Speakers not working,hardware
+Webcam not detected,hardware
+Power supply failure,hardware
+Cooling fan not working,hardware
+Cannot access network drive,network
+Internet connection is slow,network
+WiFi keeps disconnecting,network
+LAN cable not working,network
+Router configuration issue,network
+Firewall blocking website access,network
+Cannot connect to company VPN,network
+Network timeout errors,network
+Unable to ping server,network
+DNS resolution failing,network
+Port forwarding not working,network
+IP conflict detected,network
+Outlook not opening after update,software
+Excel crashing when opening files,software
+Adobe not installing properly,software
+Antivirus software error,software
+MS Teams audio not working,software
+Chrome browser freezing,software
+Software license expired,software
+Application throwing error code,software
+Cannot install new software,software
+Database connection failed,software
+PDF files not opening,software
+Email sync issues,software
+Zoom meeting connection problems,software
+File permissions error,software
+Application needs update,software
+Password reset required,access
+Password reset required,access
+Need access to shared folder,access
+Cannot login to system,access
+Access denied error message,access
+New employee onboarding access,access
+Permission denied for database,access
+Need admin rights,access
+Two factor authentication not working,access
+User account expired,access
+Access card not working,access
+Need VPN credentials,access
+Portal login failed,access
+Request access to application,access
+Security clearance needed,access
+VPN connection not working,network
+Cannot access network drive,network
+Internet connection is slow,network
+WiFi keeps disconnecting,network
+Network printer not responding,network
+Cannot connect to company VPN,network
+LAN cable not working,network
+Router configuration issue,network
+Firewall blocking website access,network
+Cannot connect to company VPN,network
+Network timeout errors,network
+Unable to ping server,network
+DNS resolution failing,network
+Port forwarding not working,network
+Network switch down,network
+IP conflict detected,network
+Laptop not turning on,hardware
+Monitor display flickering,hardware
+Keyboard keys not working,hardware
+Mouse not responding,hardware
+Printer paper jam,hardware
+Hard drive making noise,hardware
+Computer overheating,hardware
+USB ports not working,hardware
+Battery not charging,hardware
+Screen showing black lines,hardware
+Speakers not working,hardware
+Webcam not detected,hardware
+Power supply failure,hardware
+Cooling fan not working,hardware
+Laptop not turning on,hardware
+Outlook not opening after update,software
+Excel crashing when opening files,software
+Adobe not installing properly,software
+Antivirus software error,software
+MS Teams audio not working,software
+Chrome browser freezing,software
+Software license expired,software
+Application throwing error code,software
+Cannot install new software,software
+Database connection failed,software
+PDF files not opening,software
+Email sync issues,software
+Zoom meeting connection problems,software
+File permissions error,software
+Password reset required,access
+Account locked out,access
+Need access to shared folder,access
+Cannot login to system,access
+Access denied error message,access
+New employee onboarding access,access
+Permission denied for database,access
+Need admin rights,access
+Two factor authentication not working,access
+User account expired,access
+Access card not working,access
+Need VPN credentials,access
+Portal login failed,access
+Request access to application,access
