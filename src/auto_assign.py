@@ -1,4 +1,4 @@
-from src.predict import predict_category
+from predict import predict_category
 
 team_map = {
     "network": "Network Ops Team",

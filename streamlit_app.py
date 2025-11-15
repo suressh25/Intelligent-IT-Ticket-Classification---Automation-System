@@ -1,6 +1,5 @@
 import streamlit as st
 import pandas as pd
-import pickle
 from src.auto_assign import auto_assign_ticket
 import os
 

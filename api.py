@@ -3,7 +3,6 @@ from pydantic import BaseModel
 from typing import List
 import uvicorn
 from src.auto_assign import auto_assign_ticket
-import pickle
 import os
 
 # Initialize FastAPI app
